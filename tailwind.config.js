@@ -6,11 +6,15 @@ export default {
   ],
   theme: {
     extend: {
+      // AQUÍ AGREGAMOS LA FUENTE
+      fontFamily: {
+        sweet: ['"Lilita One"', 'cursive'],
+      },
       colors: {
-        menuPink: '#FADADD',   // Rosa de los dulces
-        menuOrange: '#F3B36B', // Naranja de los saborines
-        menuGreen: '#A8D5BA',  // Verde de las gomitas
-        menuPurple: '#C5B4E3', // Morado de los datos
+        menuPink: '#FADADD',
+        menuOrange: '#F3B36B',
+        menuGreen: '#A8D5BA',
+        menuPurple: '#C5B4E3',
       },
     },
   },
